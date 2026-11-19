@@ -44,6 +44,8 @@ PACKAGE_LIST=(
     needrestart
     nmap
     cryfs
+    expect
+    whois
 )
 
 # check if script running as root. if not, exit.
