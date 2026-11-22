@@ -80,5 +80,8 @@ ufw logging on
 # set up unattended upgrades
 dpkg-reconfigure unattended-upgrades
 
+# add flathub to flatpak remotes
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
 # TODO fix interfaces file
 
