@@ -46,6 +46,7 @@ PACKAGE_LIST=(
     cryfs
     expect
     whois
+    flatpak
 )
 
 # check if script running as root. if not, exit.
