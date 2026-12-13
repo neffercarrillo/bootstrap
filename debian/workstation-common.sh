@@ -47,6 +47,7 @@ PACKAGE_LIST=(
     expect
     whois
     flatpak
+    libguestfs-tools
 )
 
 # check if script running as root. if not, exit.
