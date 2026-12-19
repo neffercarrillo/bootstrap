@@ -10,6 +10,7 @@ PACKAGE_LIST=(
     make
     gcc
     podman
+    podman-compose
     mpv
     ufw
     tmux
@@ -17,6 +18,9 @@ PACKAGE_LIST=(
     irssi
     tree
     nmap
+    traceroute
+    curl
+    
 )
 
 # check if script running as root. if not, exit.
