@@ -20,6 +20,7 @@ PACKAGE_LIST=(
     nmap
     traceroute
     curl
+    lynx
     
 )
 
