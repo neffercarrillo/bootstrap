@@ -33,6 +33,10 @@ fi
 # modify sources to include contrib
 perl -p -i -e 's/main/main contrib/' /etc/apt/sources.list
 
+# modify sshd_config to allow public key authentication
+perl -p -i -e 's/#PubkeyAuthentication yes/PubkeyAuthentication yes/' /etc/ssh/sshd_config
+perl -p -i -e 's/#AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2/AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2/' /etc/ssh/sshd_config
+
 # update sources and upgrade distro
 apt update && apt upgrade -y
 
