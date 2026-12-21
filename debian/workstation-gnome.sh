@@ -10,6 +10,7 @@ PACKAGE_LIST=(
         libreoffice-gnome
         seahorse-nautilus
         shotwell
+        network-manager-openvpn-gnome
 )
 
 # check if script running as root. if not, exit.
